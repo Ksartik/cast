@@ -1,7 +1,7 @@
 # CAST: Cross-checkpoint Activation Stitching
 
 Code for **"Representational Inertia: Activation Stitching Reverses Fine-Tuned Behavior in Large Language Models"**
-(Kartik Sharma and Rakshit S. Trivedi).
+(Kartik Sharma and Rakshit S. Trivedi), [arXiv:2611.36390](https://arxiv.org/abs/2611.36390).
 
 CAST runs a donor checkpoint (usually the base model) and a receiver checkpoint (its fine-tuned descendant) on the same
 input. At a chosen layer `l`, it replaces the receiver's residual stream with the donor's activation. The receiver then
@@ -138,9 +138,11 @@ PDFs are written to `figures/`. Set `FIG_DIR` to change the location, or `FIG_PN
 
 ```bibtex
 @misc{sharma2026representational,
-  title  = {Representational Inertia: Activation Stitching Reverses Fine-Tuned Behavior in Large Language Models},
-  author = {Sharma, Kartik and Trivedi, Rakshit S.},
-  year   = {2026},
-  note   = {Preprint}
+  title         = {Representational Inertia: Activation Stitching Reverses Fine-Tuned Behavior in Large Language Models},
+  author        = {Sharma, Kartik and Trivedi, Rakshit S.},
+  year          = {2026},
+  eprint        = {2611.36390},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2611.36390}
 }
 ```
